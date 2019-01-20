@@ -4,7 +4,7 @@ To git clone the environment use following command
 
 `git clone https://github.com/AdityaWadhwa/PhySyncBridge.git` 
 
-First time user, go to the folder and initiate following command
+First time user, open cmd and use cd to go to the PhySyncBridge folder and initiate following command
 
 ` pip install virtualenv`
 
@@ -14,7 +14,7 @@ First time user, go to the folder and initiate following command
 
 `python -m ipykernel install --user --name=PhySyncEnv`
 
-Returning user
+Returning user, open cmd and use cd to go to the PhySyncBridge
 
 `PhySyncEnvWin\Scripts\activate.bat`
 
